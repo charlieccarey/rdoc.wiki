@@ -1,5 +1,5 @@
-Categorizing RDOC documents
----------------------------
+Categorizing Pubmed Articles using Research Domain Criteria.
+------------------------------------------------------------
 
 "Using Machine Learning to Categorize Pubmed Articles Based Upon Appropriate Research Domain Criteria."
 
